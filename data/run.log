@@ -1,105 +1,23 @@
 == python collector/fetch_molit.py
-마포구 trade 202606: 160건
-마포구 trade 202607: 150건
-마포구 trade 202608: 124건
-마포구 trade 202609: 92건
-마포구 trade 202610: 134건
-마포구 trade 202611: 104건
-마포구 trade 202612: 162건
-마포구 rent 202606: 901건
-마포구 rent 202607: 887건
-마포구 rent 202608: 861건
-마포구 rent 202609: 864건
-마포구 rent 202610: 1226건
-마포구 rent 202611: 848건
-마포구 rent 202612: 829건
-성동구 trade 202606: 135건
-성동구 trade 202607: 105건
-성동구 trade 202608: 57건
-성동구 trade 202609: 63건
-성동구 trade 202610: 84건
-성동구 trade 202611: 137건
-성동구 trade 202612: 16건
-성동구 rent 202606: 895건
-성동구 rent 202607: 685건
-성동구 rent 202608: 748건
-성동구 rent 202609: 568건
-성동구 rent 202610: 724건
-성동구 rent 202611: 598건
-성동구 rent 202612: 520건
-영등포구 trade 202606: 264건
-영등포구 trade 202607: 264건
-영등포구 trade 202608: 151건
-영등포구 trade 202609: 132건
-영등포구 trade 202610: 165건
-영등포구 trade 202611: 136건
-영등포구 trade 202612: 78건
-영등포구 rent 202606: 817건
-영등포구 rent 202607: 890건
-영등포구 rent 202608: 776건
-영등포구 rent 202609: 1053건
-영등포구 rent 202610: 852건
-영등포구 rent 202611: 654건
-영등포구 rent 202612: 563건
-강서구 trade 202606: 388건
-강서구 trade 202607: 404건
-강서구 trade 202608: 273건
-강서구 trade 202609: 265건
-강서구 trade 202610: 302건
-강서구 trade 202611: 298건
-강서구 trade 202612: 107건
-강서구 rent 202606: 1058건
-강서구 rent 202607: 1473건
-강서구 rent 202608: 1393건
-강서구 rent 202609: 929건
-강서구 rent 202610: 1254건
-강서구 rent 202611: 1280건
-강서구 rent 202612: 826건
-동작구 trade 202606: 159건
-동작구 trade 202607: 245건
-동작구 trade 202608: 128건
-동작구 trade 202609: 82건
-동작구 trade 202610: 130건
-동작구 trade 202611: 76건
-동작구 trade 202612: 29건
-동작구 rent 202606: 661건
-동작구 rent 202607: 637건
-동작구 rent 202608: 596건
-동작구 rent 202609: 659건
-동작구 rent 202610: 825건
-동작구 rent 202611: 662건
-동작구 rent 202612: 487건
-강동구 trade 202606: 271건
-강동구 trade 202607: 280건
-강동구 trade 202608: 206건
-강동구 trade 202609: 152건
-강동구 trade 202610: 218건
-강동구 trade 202611: 244건
-강동구 trade 202612: 53건
-강동구 rent 202606: 1484건
-강동구 rent 202607: 1301건
-강동구 rent 202608: 926건
-강동구 rent 202609: 1014건
-강동구 rent 202610: 1311건
-강동구 rent 202611: 1324건
-강동구 rent 202612: 1089건
-서대문구 trade 202606: 223건
-서대문구 trade 202607: 243건
-서대문구 trade 202608: 127건
-서대문구 trade 202609: 110건
-서대문구 trade 202610: 166건
-서대문구 trade 202611: 144건
-서대문구 trade 202612: 98건
-서대문구 rent 202606: 508건
-서대문구 rent 202607: 647건
-서대문구 rent 202608: 811건
-서대문구 rent 202609: 492건
-서대문구 rent 202610: 554건
-서대문구 rent 202611: 517건
-서대문구 rent 202612: 417건
-완료 · API 호출 98회 · 오류 0건
+전월세 API 사용 불가 · 전세 정보 없이 진행해요 (API 호출 실패: <urlopen error timed out>)
+공공데이터포털 응답이 계속 없어 이번엔 여기까지 받아요
+완료 · API 호출 0회 · 오류 8건
+  오류: 마포구 trade 202606: API 호출 실패: <urlopen error timed out>
+  오류: 마포구 trade 202607: API 호출 실패: <urlopen error timed out>
+  오류: 마포구 trade 202608: API 호출 실패: <urlopen error timed out>
+  오류: 마포구 trade 202609: API 호출 실패: <urlopen error timed out>
+  오류: 마포구 trade 202610: API 호출 실패: <urlopen error timed out>
+  오류: 마포구 trade 202611: API 호출 실패: <urlopen error timed out>
+  오류: 마포구 trade 202612: API 호출 실패: <urlopen error timed out>
+  오류: 성동구 trade 202606: API 호출 실패: <urlopen error timed out>
 == python collector/fetch_kapt.py
-K-apt 정보가 최근 것이라 건너뜀
+마포구 K-apt 사용 불가 · 세대수는 거래량으로 추정해요 (AptListService4 → API 호출 실패: <urlopen error timed out> | AptListService3 → API 호출 실패: <urlopen error timed out>)
+성동구 K-apt 사용 불가 · 세대수는 거래량으로 추정해요 (AptListService4 → API 호출 실패: <urlopen error timed out> | AptListService3 → API 호출 실패: <urlopen error timed out>)
+영등포구 K-apt 사용 불가 · 세대수는 거래량으로 추정해요 (AptListService4 → API 호출 실패: <urlopen error timed out> | AptListService3 → API 호출 실패: <urlopen error timed out>)
+강서구 K-apt 사용 불가 · 세대수는 거래량으로 추정해요 (AptListService4 → API 호출 실패: <urlopen error timed out> | AptListService3 → API 호출 실패: <urlopen error timed out>)
+동작구 K-apt 사용 불가 · 세대수는 거래량으로 추정해요 (AptListService4 → API 호출 실패: <urlopen error timed out> | AptListService3 → API 호출 실패: <urlopen error timed out>)
+강동구 K-apt 사용 불가 · 세대수는 거래량으로 추정해요 (AptListService4 → API 호출 실패: <urlopen error timed out> | AptListService3 → API 호출 실패: <urlopen error timed out>)
+서대문구 K-apt 사용 불가 · 세대수는 거래량으로 추정해요 (AptListService4 → API 호출 실패: <urlopen error timed out> | AptListService3 → API 호출 실패: <urlopen error timed out>)
 == python collector/fetch_kakao.py
 카카오 위치 정보 0개 새로 저장 · 전체 1061개 · 오류 0건
 == python collector/fetch_rone.py
